@@ -1,6 +1,6 @@
 # HLib 官网技术选型与架构
 
-更新日期：2026-12-06。状态：已初始化本地 Git 与 pnpm 工程，完成首页、中文 MDX 页、Base UI 主题菜单和静态构建；尚未推送或部署。
+更新日期：2026-12-06。状态：已初始化并推送公开 GitHub 仓库；完成首页、中文 MDX 页、Base UI 主题菜单和静态构建。本轮启用 GitHub Pages Actions 发布，使用默认 github.io 项目站地址。
 
 ## 决策状态说明
 
@@ -311,3 +311,13 @@ CI 流程：
 - pnpm check 包括格式、代码、类型、部署基址单测、生产预渲染和静态产物检查；Pagefind 实际运行 Extended 中文索引。CI 额外检查仓库子路径构建。
 - 仅初始化本地 Git；没有创建远端、推送、配置域名或发布。Pages 发布工作流、独立静态 404、正式内容、内容清单、搜索界面与 SEO 发布资料留至后续阶段。
 - React Router 7 与 Vite 8 的组合会输出 envFile 弃用与 v8 future flag 提示，目前不阻断构建；升级框架前需要重新验证。
+
+
+## 15. GitHub Pages 发布配置（2026-12-06）
+
+- 远端仓库：Zoti321/hlib_website，用户已明确要求公开，main 跟踪 origin/main。
+- Pages 发布源设为 GitHub Actions；main 推送或手动触发 deploy.yml 后执行 pnpm check，再上传 build/client，由独立部署任务发布。
+- 构建仅授予 contents:read 和 pages:read；部署仅授予 pages:write 与 id-token:write，使用 github-pages 环境，不配置个人访问令牌。
+- SITE_BASE 从 configure-pages 的 base_path 输出生成，当前为 /hlib_website/；文档与搜索结果继续通过统一基址构建。
+- 目标网址 https://zoti321.github.io/hlib_website/；独立域名不配置；暂用 GitHub Pages 默认 404。
+- 第 14 节为此前初始化记录；当前发布配置取代其中关于尚未推送与尚未部署的阶段状态。

@@ -81,7 +81,9 @@ pnpm build
 
 `SITE_BASE` 同时控制 Vite 资源基址与 React Router basename。必须保留开头和结尾的斜线。预览时与构建时使用相同值；Linux CI 可使用 `SITE_BASE=/hlib_website/ pnpm build`。
 
-CI 已配置；远端 GitHub 仓库、Pages 发布工作流、独立的静态 404 页面、域名与 DNS 将在发布阶段设置。当前初始化不会自动推送或上线。
+仓库已公开并绑定 GitHub 远端，Pages 使用 GitHub Actions 发布。推送到 main 或手动运行 Deploy GitHub Pages 工作流后，将执行完整检查并发布 build/client。部署基址从 GitHub Pages 元数据读取，无需手动维护仓库路径。
+
+网站地址：[HLib](https://zoti321.github.io/hlib_website/)。工作流见 `.github/workflows/deploy.yml`。独立域名与 DNS 暂不配置，未知地址使用 GitHub Pages 默认 404。
 
 ## 规划与素材
 
