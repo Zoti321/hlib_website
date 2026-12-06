@@ -1,0 +1,153 @@
+{
+  "name": "HLib neutral",
+  "version": "0.1",
+  "date": "2026-12-06",
+  "status": "Brand draft; not a complete M3 implementation",
+  "primitive": {
+    "neutral": {
+      "0": "#000000",
+      "8": "#141414",
+      "10": "#1A1A1A",
+      "16": "#292929",
+      "20": "#333333",
+      "24": "#3D3D3D",
+      "36": "#5C5C5C",
+      "46": "#757575",
+      "55": "#8C8C8C",
+      "74": "#BDBDBD",
+      "82": "#D1D1D1",
+      "90": "#E5E5E5",
+      "94": "#F0F0F0",
+      "96": "#F5F5F5",
+      "98": "#FAFAFA",
+      "100": "#FFFFFF"
+    },
+    "radius": {
+      "small": "8px",
+      "medium": "12px",
+      "large": "16px",
+      "extraLarge": "28px",
+      "full": "9999px"
+    },
+    "font": {
+      "sans": "ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif"
+    },
+    "motion": {
+      "short": "120ms",
+      "medium": "200ms"
+    },
+    "stateOpacity": {
+      "hover": 0.08,
+      "focus": 0.12,
+      "pressed": 0.12
+    }
+  },
+  "semantic": {
+    "light": {
+      "primary": "16",
+      "on-primary": "100",
+      "primary-container": "90",
+      "on-primary-container": "10",
+      "secondary": "36",
+      "on-secondary": "100",
+      "surface": "98",
+      "on-surface": "10",
+      "surface-container-low": "100",
+      "surface-container": "94",
+      "surface-container-high": "90",
+      "on-surface-variant": "36",
+      "outline": "46",
+      "outline-variant": "82",
+      "inverse-surface": "20",
+      "inverse-on-surface": "96"
+    },
+    "dark": {
+      "primary": "90",
+      "on-primary": "16",
+      "primary-container": "24",
+      "on-primary-container": "94",
+      "secondary": "74",
+      "on-secondary": "16",
+      "surface": "8",
+      "on-surface": "94",
+      "surface-container-low": "10",
+      "surface-container": "16",
+      "surface-container-high": "20",
+      "on-surface-variant": "74",
+      "outline": "55",
+      "outline-variant": "24",
+      "inverse-surface": "90",
+      "inverse-on-surface": "10"
+    }
+  },
+  "component": {
+    "button-container": "primary",
+    "button-label": "on-primary",
+    "dialog-container": "surface-container-high",
+    "dialog-label": "on-surface",
+    "menu-container": "surface-container",
+    "menu-label": "on-surface",
+    "focus-ring": "primary"
+  },
+  "contrastChecks": [
+    {
+      "theme": "light",
+      "foreground": "on-primary",
+      "background": "primary",
+      "ratio": 14.55
+    },
+    {
+      "theme": "light",
+      "foreground": "on-primary-container",
+      "background": "primary-container",
+      "ratio": 13.82
+    },
+    {
+      "theme": "light",
+      "foreground": "on-surface",
+      "background": "surface",
+      "ratio": 16.67
+    },
+    {
+      "theme": "light",
+      "foreground": "on-surface-variant",
+      "background": "surface-container",
+      "ratio": 5.87
+    },
+    {
+      "theme": "dark",
+      "foreground": "on-primary",
+      "background": "primary",
+      "ratio": 11.55
+    },
+    {
+      "theme": "dark",
+      "foreground": "on-primary-container",
+      "background": "primary-container",
+      "ratio": 9.53
+    },
+    {
+      "theme": "dark",
+      "foreground": "on-surface",
+      "background": "surface",
+      "ratio": 16.17
+    },
+    {
+      "theme": "dark",
+      "foreground": "on-surface-variant",
+      "background": "surface-container",
+      "ratio": 7.74
+    }
+  ],
+  "semanticStatus": {
+    "light": {
+      "error": "#B3261E",
+      "on-error": "#FFFFFF"
+    },
+    "dark": {
+      "error": "#FFB4AB",
+      "on-error": "#601410"
+    }
+  },
+  "encoding": "semantic theme values reference primitive.neutral tone keys; semanticStatus stores explicit status colors"
+}

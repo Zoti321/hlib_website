@@ -1,0 +1,89 @@
+/* HLib neutral brand draft, 2026-12-06. Source values: design-tokens.json. */
+:root {
+  --hl-neutral-0: #000000;
+  --hl-neutral-8: #141414;
+  --hl-neutral-10: #1A1A1A;
+  --hl-neutral-16: #292929;
+  --hl-neutral-20: #333333;
+  --hl-neutral-24: #3D3D3D;
+  --hl-neutral-36: #5C5C5C;
+  --hl-neutral-46: #757575;
+  --hl-neutral-55: #8C8C8C;
+  --hl-neutral-74: #BDBDBD;
+  --hl-neutral-82: #D1D1D1;
+  --hl-neutral-90: #E5E5E5;
+  --hl-neutral-94: #F0F0F0;
+  --hl-neutral-96: #F5F5F5;
+  --hl-neutral-98: #FAFAFA;
+  --hl-neutral-100: #FFFFFF;
+  --hl-font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --hl-radius-small: 8px;
+  --hl-radius-medium: 12px;
+  --hl-radius-large: 16px;
+  --hl-radius-extra-large: 28px;
+  --hl-radius-full: 9999px;
+  --hl-duration-short: 120ms;
+  --hl-duration-medium: 200ms;
+  --hl-state-hover-opacity: 0.08;
+  --hl-state-focus-opacity: 0.12;
+  --hl-state-pressed-opacity: 0.12;
+}
+
+:root,
+:root[data-theme="light"] {
+  color-scheme: light;
+  --hl-color-primary: var(--hl-neutral-16);
+  --hl-color-on-primary: var(--hl-neutral-100);
+  --hl-color-primary-container: var(--hl-neutral-90);
+  --hl-color-on-primary-container: var(--hl-neutral-10);
+  --hl-color-secondary: var(--hl-neutral-36);
+  --hl-color-on-secondary: var(--hl-neutral-100);
+  --hl-color-surface: var(--hl-neutral-98);
+  --hl-color-on-surface: var(--hl-neutral-10);
+  --hl-color-surface-container-low: var(--hl-neutral-100);
+  --hl-color-surface-container: var(--hl-neutral-94);
+  --hl-color-surface-container-high: var(--hl-neutral-90);
+  --hl-color-on-surface-variant: var(--hl-neutral-36);
+  --hl-color-outline: var(--hl-neutral-46);
+  --hl-color-outline-variant: var(--hl-neutral-82);
+  --hl-color-inverse-surface: var(--hl-neutral-20);
+  --hl-color-inverse-on-surface: var(--hl-neutral-96);
+  --hl-color-error: #B3261E;
+  --hl-color-on-error: #FFFFFF;
+  --hl-button-container: var(--hl-color-primary);
+  --hl-button-label: var(--hl-color-on-primary);
+  --hl-dialog-container: var(--hl-color-surface-container-high);
+  --hl-dialog-label: var(--hl-color-on-surface);
+  --hl-menu-container: var(--hl-color-surface-container);
+  --hl-menu-label: var(--hl-color-on-surface);
+  --hl-focus-ring: var(--hl-color-primary);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --hl-color-primary: var(--hl-neutral-90);
+  --hl-color-on-primary: var(--hl-neutral-16);
+  --hl-color-primary-container: var(--hl-neutral-24);
+  --hl-color-on-primary-container: var(--hl-neutral-94);
+  --hl-color-secondary: var(--hl-neutral-74);
+  --hl-color-on-secondary: var(--hl-neutral-16);
+  --hl-color-surface: var(--hl-neutral-8);
+  --hl-color-on-surface: var(--hl-neutral-94);
+  --hl-color-surface-container-low: var(--hl-neutral-10);
+  --hl-color-surface-container: var(--hl-neutral-16);
+  --hl-color-surface-container-high: var(--hl-neutral-20);
+  --hl-color-on-surface-variant: var(--hl-neutral-74);
+  --hl-color-outline: var(--hl-neutral-55);
+  --hl-color-outline-variant: var(--hl-neutral-24);
+  --hl-color-inverse-surface: var(--hl-neutral-90);
+  --hl-color-inverse-on-surface: var(--hl-neutral-10);
+  --hl-color-error: #FFB4AB;
+  --hl-color-on-error: #601410;
+  --hl-button-container: var(--hl-color-primary);
+  --hl-button-label: var(--hl-color-on-primary);
+  --hl-dialog-container: var(--hl-color-surface-container-high);
+  --hl-dialog-label: var(--hl-color-on-surface);
+  --hl-menu-container: var(--hl-color-surface-container);
+  --hl-menu-label: var(--hl-color-on-surface);
+  --hl-focus-ring: var(--hl-color-primary);
+}
